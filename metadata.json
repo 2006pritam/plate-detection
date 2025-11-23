@@ -1,0 +1,7 @@
+{
+  "name": "PlateWatch AI",
+  "description": "Real-time license plate detection and vehicle analysis system using Gemini Flash 2.5 computer vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
